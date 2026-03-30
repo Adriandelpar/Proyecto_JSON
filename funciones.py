@@ -20,7 +20,6 @@ def contar_paises_por_continente():
     return conteo
 
 
-
 def paises_y_ciudades():
     continente = input("Introduce un continente: ")
 
@@ -37,5 +36,21 @@ def paises_y_ciudades():
                 print(" - ",c['nombre'])
 
 
+def buscar_ciudad():
+    ciudad_buscar = input("Introduce una ciudad importante: ")
+
+    for loc in data["localidades"]:
+        info = loc["info"]
+        pais = info["pais"]["nombre"]
+        continente = info["continente"]
+
+        ciudades = info["pais"]["capital"]["ciudades_importantes"]
+
+        for c in ciudades:
+            if c["nombre"].lower() == ciudad_buscar.lower():
+                print("La ciudad ",c['nombre']," está en ",pais," (",continente,")")
+                return
+
+    print("Ciudad no encontrada")
 
 
