@@ -32,7 +32,7 @@ def main():
         elif opcion == "4":
             buscar_ciudad()
         elif opcion == "5":
-            print(1)
+            poblacion_capitales_por_continente()
         elif opcion == "0":
             print("Saliendo del programa...")
             break

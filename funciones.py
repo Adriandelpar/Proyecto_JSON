@@ -54,3 +54,18 @@ def buscar_ciudad():
     print("Ciudad no encontrada")
 
 
+def poblacion_capitales_por_continente():
+    conteo = {}
+
+    for loc in data["localidades"]:
+        info = loc["info"]
+        continente = info["continente"]
+        poblacion = info["pais"]["capital"]["poblacion"]
+
+        conteo[continente] = conteo.get(continente, 0) + poblacion
+
+    ordenado = sorted(conteo.items(), key=lambda x: x[1], reverse=True)
+
+    print("\nPoblación total de capitales por continente:")
+    for cont, total in ordenado:
+        print(cont,": ,",total)
