@@ -37,14 +37,19 @@ localidades
                 └── barrios            (array)
                 
 Funciones del programa
+
 Función 1 — Listar continentes
 Recorre el JSON y muestra por pantalla todos los continentes que aparecen en el archivo, sin repeticiones. Útil para tener una visión general de los datos disponibles.
+
 Función 2 — Contar países por continente
 Para cada continente presente en el JSON, cuenta cuántos países tiene registrados y muestra el resultado. Permite ver de un vistazo qué continentes tienen más representación en el dataset.
+
 Función 3 — Países y ciudades de un continente
 Solicita al usuario que introduzca por teclado el nombre de un continente. A continuación muestra todos los países que pertenecen a ese continente junto con sus ciudades importantes. Si el continente introducido no existe en el JSON, se informa al usuario.
+
 Función 4 — Buscar país y continente por ciudad
 Solicita al usuario que introduzca el nombre de una ciudad importante. El programa busca esa ciudad dentro del JSON y devuelve el país y el continente al que pertenece. Permite localizar rápidamente de dónde es una ciudad sin conocer su país de antemano.
+
 Función 5 — Población total de capitales por continente
 Suma la población de todas las capitales agrupándolas por continente y muestra los resultados ordenados de mayor a menor. Esto permite comparar el peso demográfico de las capitales entre continentes de forma visual.
 

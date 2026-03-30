@@ -28,11 +28,11 @@ def main():
                 print(cont,": ",num)
 
         elif opcion == "3":
-
+            paises_y_ciudades();
         elif opcion == "4":
-
+            print(1)
         elif opcion == "5":
-
+            print(1)
         elif opcion == "0":
             print("Saliendo del programa...")
             break
