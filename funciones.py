@@ -68,4 +68,4 @@ def poblacion_capitales_por_continente():
 
     print("\nPoblación total de capitales por continente:")
     for cont, total in ordenado:
-        print(cont,": ,",total)
+        print(cont,":",total)
